@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SKU Packing Tool</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container main-box">
+  <div class="card shadow-lg upload-card">
+    <div class="card-body">
+
+      <h3 class="text-center mb-4 fw-bold text-primary">
+        SKU Packing Reconciliation
+      </h3>
+
+      <!-- Supplier Upload -->
+      <div class="mb-3">
+        <label class="form-label fw-bold">Supplier Excel</label>
+        <div class="custom-upload">
+          <input type="file" id="supplier" />
+          <span id="supplierName">No file selected</span>
+        </div>
+      </div>
+
+      <!-- Packing Upload -->
+      <div class="mb-3">
+        <label class="form-label fw-bold">Packing Status CSV</label>
+        <div class="custom-upload">
+          <input type="file" id="packing" />
+          <span id="packingName">No file selected</span>
+        </div>
+      </div>
+
+      <!-- Process Button -->
+      <div class="d-grid mt-4">
+        <button id="processBtn" class="btn btn-primary btn-lg">
+          Process
+        </button>
+      </div>
+
+      <!-- Progress -->
+      <div class="progress mt-4 d-none" id="progressBox">
+        <div
+          class="progress-bar progress-bar-striped progress-bar-animated"
+          id="progressBar"
+          style="width:0%">
+          0%
+        </div>
+      </div>
+
+      <!-- Download Button -->
+      <div class="d-grid mt-4 d-none" id="downloadBox">
+        <button id="downloadBtn" class="btn btn-success btn-lg">
+          Download Excel
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- XLSX -->
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
